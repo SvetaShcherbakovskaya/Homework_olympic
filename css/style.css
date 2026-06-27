@@ -1,0 +1,56 @@
+.rings {
+    width: 500px;
+    height: 200px;
+    padding: 50px 50px 50px 50px;
+    position: relative;
+}
+
+.blue {
+    border: 10px solid blue;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.black {
+    border: 10px solid black;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 130px;
+    top: 0;
+}
+
+.red {
+    border: 10px solid red;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 270px;
+    top: 0;
+}
+
+.yellow {
+    border: 10px solid yellow;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 60px;
+    top: 130px;
+}
+
+.green {
+    border: 10px solid green;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 200px;
+    top: 130px;
+}
